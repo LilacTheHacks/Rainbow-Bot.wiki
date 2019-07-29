@@ -1,0 +1,1 @@
+Welcome to the Rainbow-Bot wiki! This Shows You The Facts About The rainbow Discord Bot Of course You know This Bot is In Beta!~ So You Might wanna Hold Your Horses! Fact 1: She might Rainbow Your text! But That's a beta Code Into The Bot Also Fact 2: The Discord Bot Is Created With offical Support!~ She Might Be A little mean and fact 3: She's Made of Python Code!~
